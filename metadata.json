@@ -1,0 +1,5 @@
+{
+  "name": "CyberGuard Range",
+  "description": "A simulation of a Cyber Range integrating Pikachu (Target), Safeline (WAF), and an AI Analyst (LangGraph+MCP) powered by DeepSeek.",
+  "requestFramePermissions": []
+}
